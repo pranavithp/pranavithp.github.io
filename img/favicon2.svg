@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 213.96 213.96">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #f8ede2;
+      }
+
+      .cls-2 {
+        fill: #211717;
+      }
+    </style>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <rect class="cls-1" width="213.96" height="213.96"/>
+    <rect class="cls-2" x="6.17" y="6.17" width="201.61" height="201.61"/>
+    <circle class="cls-1" cx="107.25" cy="106.78" r="84.12"/>
+    <circle class="cls-2" cx="129.46" cy="86.22" r="68.5"/>
+  </g>
+</svg>

@@ -1,0 +1,196 @@
+/* CSS STYLINGS FOR COMMON INTRO PARTIALS */
+* {
+
+    --black: #1e1d1a;
+    --white:  #FFF6E5;
+    --blue: #006FFF;
+    --green: #5DC37D;
+    --orange: #FC5130;
+    --yellow: #FDFF86;
+  
+  }
+/* ******** */
+.introcontainer{
+    height: 100%;
+    gap: 7rem;
+    min-height: 708px;
+}
+.dev-about-text p {
+font-size: 0.8em;
+}
+.dev-about-content_wrapper {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: inherit;
+  gap: 7rem;
+  justify-content: space-around;
+  margin: 0 1rem;
+}
+  a.coming-soon{
+    color: rgb(196, 196, 191);
+  }
+
+  .dev-about-text h2{
+    text-align: center;
+  }
+  .dev-about-text p{
+    text-align: center;
+  }
+.dev-about-text {
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    gap: 1rem;
+  
+}
+.projectslist_cntr h4{
+display: none;
+}
+
+.projectslist_cntr{
+
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    font-family: 'Manrope', sans-serif;
+
+}
+.projectslist_cntr h3{
+
+    font-size: 1.5em;
+    font-family: 'Manrope', sans-serif;
+    font-weight: 400;
+    text-transform: uppercase;
+
+
+}
+.projectslist li a{
+    text-decoration: none;
+    color: #000;
+}
+.projectslist li a:hover,.projectslist li a.active {
+
+    color: var(--orange);
+}
+.projectslist_cntr ul{
+    display: flex;
+    flex-direction: column;
+
+  
+
+}
+.projectslist li{
+    text-emphasis: end;
+    text-transform: uppercase;
+    margin: 0.3rem 0rem;
+
+    font-size: 0.9em;
+
+    padding-left: 0.5rem;
+
+    padding-bottom: 0.5rem;
+    list-style-position: inside;
+    border-bottom: solid 0.5px #000000;
+
+  
+   
+}
+
+
+.project-skill{
+    border: #403D38 solid 0.5px;
+    font-size: smaller;
+    text-transform: none;
+    border-radius: 50px;
+    padding: 0rem 0.5rem;
+    font-size: 0.7rem;
+  float: right;
+  margin-left: 0.5rem;
+}
+
+.links_cntr ul{
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+
+    text-decoration: underline;
+}
+.links_cntr li{
+    font-size: 0.6rem;
+    font-family: 'Roboto Mono', monospace; 
+}
+.future-list{
+  opacity: 0;
+}
+
+/* ******** */
+
+
+@media screen and (min-width : 950px){
+
+    /* *******
+      INTRO****** */
+      .dev-about-text {
+          display: flex;
+          flex-direction: column;
+          justify-content: unset;
+          gap: 0.5rem;
+        
+        }
+        .dev-about-text h2{
+          text-align: start;
+        }
+        .dev-about-text p{
+          text-align: start;
+        }
+  
+        .projectslist_cntr {
+          display: flex;
+          flex-direction: column;
+          gap: 1rem;
+         
+        }
+        .introcontainer{
+      
+          gap: 0rem;
+      }
+  
+      .dev-about-content_wrapper{
+          gap:0rem;
+          margin:0; 
+        }
+      
+  .introcontainer{
+    height: 100%;
+    gap: 7rem;
+  }
+  
+  .dev-about-content_wrapper {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 94%;
+    gap: 7rem;
+  }
+  
+  .dev-about-text {
+  
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  
+    gap: 1rem;
+  
+  }
+  .projectslist_cntr{
+  
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  
+  }
+
+}
